@@ -5,7 +5,7 @@
 - **Institution & Roll Identifier:** `VIT-AP University | 23BCE20221`
 - **Email:** `rohithkethu1921@gmail.com`
 - **GitHub Repository Link:** https://github.com/rohithkethu1921-ux/yubi-challenge-2
-- **Target Commit Hash:** `[PENDING: git rev-parse HEAD]`
+- **Target Commit Hash:** `d69e4d74fd659b80c202c0e932ee4b822af00341`
 - **Submission Date:** `2026-12-06`
 
 ## 2. Problem Statement & Domain Framing
